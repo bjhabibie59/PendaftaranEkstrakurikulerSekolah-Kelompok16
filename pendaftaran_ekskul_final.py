@@ -163,7 +163,6 @@ def minta_ekskul(data):
 
 
 def cari_ekskul(kode):
-    # mengembalikan tuple (kode, nama, kuota, biaya)
     for data_ekskul in EKSKUL:
         if data_ekskul[0] == kode:
             return data_ekskul
@@ -343,7 +342,6 @@ def login():
 
 
 def menu_admin(data):
-    # mengembalikan True jika memilih keluar program, False jika logout
     while True:
         tampilkan_menu("admin")
         pilihan = baca_pilihan("Pilih menu : ", {0, 1, 2, 3, 4, 5, 9})
@@ -367,7 +365,6 @@ def menu_admin(data):
 
 
 def menu_user(data):
-    # mengembalikan True jika memilih keluar program, False jika logout
     while True:
         tampilkan_menu("user")
         pilihan = baca_pilihan("Pilih menu : ", {0, 1, 2, 3, 9})
