@@ -1,3 +1,3 @@
 Sistem Pendaftaran Ekstrakurikuler Sekolah - Kelompok 16 
-- Baharuddin Jusuf Habibie
-- Mahar Ajig Abdul Kodir
+- Baharuddin Jusuf Habibie - 26-009
+- Mahar Ajig Abdul Kodir - 26-038
